@@ -1,9 +1,6 @@
-**v6.4.X**
-- 3 - Auto-Flush unavailable streams on pageLoad
-- 2 - Set fileName Pattern for Downloads
-- 1 - Fix Downloading
-- 0 - Import & Export Library Data
-- 0 - Various Optimizations
+**v6.4**
+- Import & Export Library Data
+- Various Optimizations
 
 **v6.3**
 - Library (Discover, History, Favorites, Playlists)
