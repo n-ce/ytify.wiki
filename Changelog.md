@@ -1,7 +1,5 @@
-**v6.4.3**
-- Auto-Flush unavailable streams on pageLoad
-
 **v6.4.X**
+- 3 - Auto-Flush unavailable streams on pageLoad
 - 2 - Set fileName Pattern for Downloads
 - 1 - Fix Downloading
 - 0 - Import & Export Library Data
