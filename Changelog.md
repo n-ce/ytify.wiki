@@ -1,3 +1,10 @@
+**v6.5**
+- Prompt Updates (with changelog)
+- Custom Instance
+- Settings Categorization
+- Invidious Playback Support
+- Captions Removal
+
 **v6.4**
 - Import & Export Library Data
 - Various Optimizations
