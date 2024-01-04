@@ -1,3 +1,8 @@
+**v6.6**
+- Implemented Snackbar / Toast Notifications
+- Fixes related to api lists handling
+- update packages
+
 **v6.5**
 - Prompt Updates (with changelog)
 - Custom Instance
