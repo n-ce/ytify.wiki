@@ -3,7 +3,7 @@
   - Brings back TTML subs.
   - Should bring Livestream support.
 - **Custom Built-in Components**
-  - Replaces `<a href=:id is='stream-item'>` with `<stream-item>`.
+  - Replaces `<stream-item>` with `<a href=:id is='stream-item'>`.
     - use the `is` polyfill for safari.
   - Allows user to use long-press or right click on stream-item.
 
