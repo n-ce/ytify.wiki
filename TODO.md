@@ -1,0 +1,19 @@
+- **Dash Support**
+  - Back to using Piped only.
+  - Brings back TTML subs.
+  - Should bring Livestream support.
+- **Custom Built-in Components**
+  - Replaces `<a href=:id is='stream-item'>` with `<stream-item>`.
+    - use the `is` polyfill for safari.
+  - Allows user to use long-press or right click on stream-item.
+
+- **Draggable Queue Items [Upcoming]**
+  - Uses the HTML Drag and Drop API for list items.
+
+- **UI Revamp**
+  - Collapsable/Expandable Player.
+    - Library becomes the Default Tab.
+  - Bottom Navigation in Portrait.
+  - Scrollable Navigation 
+    - Left <--> Right for Portrait
+    - Top <--> Bottom for Landscape
