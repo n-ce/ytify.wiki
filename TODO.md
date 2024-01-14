@@ -2,6 +2,8 @@
   - Back to using Piped only.
   - Brings back TTML subs.
   - Should bring Livestream support.
+  - Removes Invidious API Request
+
 - **Custom Built-in Components**
   - Replaces `<stream-item>` with `<a href=:id is='stream-item'>`.
     - use the `is` polyfill for safari.
