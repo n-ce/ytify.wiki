@@ -9,6 +9,11 @@
     - use the `is` polyfill for safari.
   - Allows user to use long-press or right click on stream-item.
 
+- **Channel Subscription**
+  - Allows to see full channel stream list.
+  - reduce memory footprint in library.
+  - users will get new stream notifications.
+
 - **Draggable Queue Items [Upcoming]**
   - Uses the HTML Drag and Drop API for list items.
 
