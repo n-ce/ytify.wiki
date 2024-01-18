@@ -14,6 +14,11 @@
   - reduce memory footprint in library.
   - users will get new stream notifications.
 
+- **list Query param**
+  - `/list?:id`
+  - Enables opening channels / playlists directly from links
+  - Additionally can add a document title for lists as well as search
+
 - **Draggable Queue Items [Upcoming]**
   - Uses the HTML Drag and Drop API for list items.
 
