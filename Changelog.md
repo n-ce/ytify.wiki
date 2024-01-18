@@ -1,7 +1,8 @@
 **v6.6**
 - Implemented Snackbar / Toast Notifications
 - Fixes related to api lists handling
-- update packages
+- Square Thumbnails for music streams in search & player
+- updated packages
 
 **v6.5**
 - Prompt Updates (with changelog)
