@@ -29,3 +29,6 @@
   - Scrollable Navigation 
     - Left <--> Right for Portrait
     - Top <--> Bottom for Landscape
+
+- **Caching Audio**
+  - using Cache API
