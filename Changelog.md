@@ -1,3 +1,20 @@
+**v6.7**
+- Fix Instance readditions
+- Fix Safari Codec Override
+- Fix MediaSession Duration
+- Fix load more search results
+- Added Listen Later in Library
+- Added Store History toggle in settings
+- Added Store Discoveries toggle in settings
+- Added tab on Startup selector in settings
+- Added filter songs by default toggle in settings
+- Refactored Updater to be very efficient & better changelog rendering
+- Refactored Sort by time into filters as 'All by time'
+- Improve : /list route now supports ?channel & ?playlist
+- Improve : Streams / Channels / Playlists are now clickable as links.
+- Improve : Reliability of Channel Avatars which are now proxied over the selected thumbnail instance
+- Improve : First time visitors can now access all ytify links without initial load
+
 **v6.6**
 - Implemented Snackbar / Toast Notifications
 - Fixes related to api lists handling
