@@ -1,1 +1,1 @@
-Clearing 'cache' & or 'settings' data in settings should eliminate most conflicts otherwise you are requested to create an [issue](https://github.com/n-ce/ytify/issues/new) or report the bug in [ytify settings](https://ytify.netlify.app/settings).
+# Clearing `cache` & or `settings` data in settings should eliminate most conflicts otherwise you are requested to create an [issue](https://github.com/n-ce/ytify/issues/new) or report the bug in [ytify settings](https://ytify.netlify.app/settings).
