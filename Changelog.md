@@ -10,6 +10,7 @@
 - Added filter songs by default toggle in settings
 - Refactored Updater to be very efficient & better changelog rendering
 - Refactored Sort by time into filters as 'All by time'
+- Refactored Web Components to use [Lit](https://github.com/lit/lit/)
 - Improve : /list route now supports ?channel & ?playlist
 - Improve : Streams / Channels / Playlists are now clickable as links.
 - Improve : Reliability of Channel Avatars which are now proxied over the selected thumbnail instance
