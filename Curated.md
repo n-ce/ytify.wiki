@@ -47,6 +47,6 @@
         "name": "Lofi Loft",
         "uploaderName": "YouTube Music",
         "url": "/playlists/RDCLAK5uy_kb7EBi6y3GrtJri4_ZH56Ms786DFEimbM",
-        "thumbnail": "/9I45SYZAfTeR17ByV9i2yDpWhQ5DTWMCrW3Lei8vMIiZzeyUnf2zRFUDBob4TGwgUkXAAR_x1Xa8VA=w544-h544-l90-rw?host=lh3.googleusercontent.com"
+        "thumbnail": "/9I45SYZAfTeR17ByV9i2yDpWhQ5DTWMCrW3Lei8vMIiZzeyUnf2zRFUDBob4TGwgUkXAAR_x1Xa8VA=w544-h544-l90-rj?host=lh3.googleusercontent.com"
     }
 ]
