@@ -25,7 +25,7 @@
         "type": "playlist",
         "name": "Top 100 Songs Brasil",
         "uploaderName": "YouTube Music",
-        "url": "playlists/PL4fGSI1pDJn7rGBE8kEC0CqTa1nMh9AKB",
+        "url": "/playlists/PL4fGSI1pDJn7rGBE8kEC0CqTa1nMh9AKB",
         "thumbnail": "/LaTpXNcHTTKTfSNQZaAWTlLydOkNLQ5zoZ8clTcS3tgXzREb_dLW2IjQ25q_JyZ9Olaeg2MKUXw=s1200?host=yt3.ggpht.com"
     },
     {
