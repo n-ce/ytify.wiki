@@ -1,6 +1,7 @@
 **v6.8**
 - NEW : Auto-Queue (enabled by default, can be toggled in settings)
 - NEW : Lazy Load Images (disabled by default, can be toggled in settings)
+- Removed channel avatar support
 - Use Event Delegation wherever possible to maximize efficiency
 - Increased Discover Limit to 256 items
 - Improve Toggle Switch Styling
