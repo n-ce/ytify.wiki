@@ -1,3 +1,13 @@
+**v6.8**
+- NEW : Auto-Queue (enabled by default, can be toggled in settings)
+- NEW : Lazy Load Images (disabled by default, can be toggled in settings)
+- Use Event Delegation wherever possible to maximize efficiency
+- Increased Discover Limit to 256 items
+- Improve Toggle Switch Styling
+- Improve Stream Item Layout
+- Improve Firefox support for Volume Bar
+- Updated Dependencies
+
 **v6.7**
 - Fix Instance readditions
 - Fix Safari Codec Override
