@@ -23,6 +23,10 @@ Top 100 Songs Brasil
 /playlists/PL4fGSI1pDJn7rGBE8kEC0CqTa1nMh9AKB
 /LaTpXNcHTTKTfSNQZaAWTlLydOkNLQ5zoZ8clTcS3tgXzREb_dLW2IjQ25q_JyZ9Olaeg2MKUXw=s1200?host=yt3.ggpht.com
 
+Pop Gold
+/playlists/VLRDCLAK5uy_nHSqCJjDrW9HBhCNdF6tWPdnOMngOv0wA
+/rAUuEbLF7CYEYBXU3yAY4npMCzTgPxMhlD-ygH9iv_SuDXGDuDvO0Z4MTh33xAI6o3UnpWFe26MS_hBZ=w512-h512-l90-rj?host=yt3.ggpht.com
+
 Classical Focus
 /playlists/RDCLAK5uy_n9hGvSNdO2TpX8jJuiThvnfrfIi1qNRnY
 /Jx8ayDHUoBH0ZDj87d2Jibuvd0nXxeVf3RAbYUAf3f2o3Sr9vWkMVVGfgMLjjAuFBXcp7Wl-JW3pVzw=w544-h544-l90-rw?host=lh3.googleusercontent.com
