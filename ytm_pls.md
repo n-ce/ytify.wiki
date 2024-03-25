@@ -11,10 +11,6 @@ TOP 100 Songs United States
 /playlists/PL4fGSI1pDJn6O1LS0XSdF3RyO0Rq_LDeI
 /EJcndQYhm1NaCEutBx6XxY9np_pbYsG7OoWsdMObNL0FgeEaKrj1o_s5zCXv_gSLH1I94ohj-7o=s1200?host=yt3.ggpht.com"
 
-Top 100 Songs Brasil
-/playlists/PL4fGSI1pDJn7rGBE8kEC0CqTa1nMh9AKB
-/LaTpXNcHTTKTfSNQZaAWTlLydOkNLQ5zoZ8clTcS3tgXzREb_dLW2IjQ25q_JyZ9Olaeg2MKUXw=s1200?host=yt3.ggpht.com
-
 Top 100 Songs United Kingdom
 /playlists/PL4fGSI1pDJn6_f5P3MnzXg9l3GDfnSlXa
 /FPLPlN-BxcWFWA6gVgmTy7P4zjvjMfktpNF7lqzpAyALG97MyB_RQZv47ecxafKE6xT1fPcDiw=s1200?host=yt3.ggpht.com
@@ -22,6 +18,10 @@ Top 100 Songs United Kingdom
 Top 100 Songs la France
 /playlists/VLPL4fGSI1pDJn7bK3y1Hx-qpHBqfr6cesNs
 /3F748BXjwSBNEnXRIIzappcsrGrOz00lZY5XtJMi1InPcWdzkHlLv0D0vMeIVB5efFqXcfyq-o8?host=yt3.ggpht.com
+
+Top 100 Songs Brasil
+/playlists/PL4fGSI1pDJn7rGBE8kEC0CqTa1nMh9AKB
+/LaTpXNcHTTKTfSNQZaAWTlLydOkNLQ5zoZ8clTcS3tgXzREb_dLW2IjQ25q_JyZ9Olaeg2MKUXw=s1200?host=yt3.ggpht.com
 
 Classical Focus
 /playlists/RDCLAK5uy_n9hGvSNdO2TpX8jJuiThvnfrfIi1qNRnY
