@@ -1,3 +1,15 @@
+**v6.8.3**
+- Fixed Duplicate Search Results when sorted by time
+- Community Highlights => Featured Playlists
+- Various Optimizations
+- Updated Dependencies
+
+**v6.8.2**
+- Fix Channel / Playlist Item click event
+
+**v6.8.1**
+- Channel View Fix in Library
+
 **v6.8**
 - NEW : Auto-Queue (enabled by default, can be toggled in settings)
 - NEW : Lazy Load Images (disabled by default, can be toggled in settings)
