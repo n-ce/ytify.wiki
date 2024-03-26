@@ -11,6 +11,8 @@ The workings of the entire project will be documented here for future contributo
 # Featured Playlists
 [`Dataset`](https://github.com/n-ce/ytify/wiki/ytm_pls) / [`Raw`](https://github.com/n-ce/ytify/wiki/ytm_pls?raw=true)
 
+#### Outline
+
 - It uses a basic txt formatting not json for efficiency.
 - A new playlist data appears after every blank line.
 - Each data item is separated by a line.
@@ -18,5 +20,24 @@ The workings of the entire project will be documented here for future contributo
 - The second item is playlist id.
 - The third item is playlist thumbnail id.
 
+#### Develop
+Here's an example implementation in js that converts the text to array to an array of objects.
+```js
+fetch('https://raw.githubusercontent.com/wiki/n-ce/ytify/ytm_pls.md')
+    .then(res => res.text())
+    .then(text => text.split('\n'))
+    .then(data => {
+      const array = [];
+      for (let i = 0; i < data.length; i += 4)
+        array.push({
+          "type": "playlist",
+          "name": data[i + 1],
+          "uploaderName": "YouTube Music",
+          "url": '/playlists/' + data[i + 2],
+          "thumbnail": '/' + data[i + 3]
+        });
+       // do whatever with array
+    });
+```
 
 # More...
