@@ -12,7 +12,7 @@ PL4fGSI1pDJn6O1LS0XSdF3RyO0Rq_LDeI
 EJcndQYhm1NaCEutBx6XxY9np_pbYsG7OoWsdMObNL0FgeEaKrj1o_s5zCXv_gSLH1I94ohj-7o
 
 Top 100 Songs United Kingdom
-/playlists/PL4fGSI1pDJn6_f5P3MnzXg9l3GDfnSlXa
+PL4fGSI1pDJn6_f5P3MnzXg9l3GDfnSlXa
 FPLPlN-BxcWFWA6gVgmTy7P4zjvjMfktpNF7lqzpAyALG97MyB_RQZv47ecxafKE6xT1fPcDiw
 
 Top 100 Songs la France
