@@ -9,7 +9,7 @@ The workings of the entire project will be documented here for future contributo
 # Library
 # Queue
 # Featured Playlists
-[`Dataset`](https://github.com/n-ce/ytify/wiki/ytm_pls) / [`Raw`](https://github.com/n-ce/ytify/wiki/ytm_pls?raw=true)
+[`Dataset`](https://github.com/n-ce/ytify/wiki/ytm_pls) / [`Raw`](https://github.com/n-ce/ytify/wiki/ytm_pls.md?raw=true)
 
 #### Outline
 
