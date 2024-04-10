@@ -9,7 +9,7 @@ The workings of the entire project will be documented here for future contributo
 # Library
 # Queue
 # Featured Playlists
-[`Dataset`](https://github.com/n-ce/ytify/wiki/ytm_pls) / [`Raw`](https://github.com/n-ce/ytify/wiki/ytm_pls.md?raw=true)
+[`Dataset`](https://github.com/n-ce/ytify/wiki/ytm_pls) / [`Raw`](https://raw.githubusercontent.com/wiki/n-ce/ytify/ytm_pls.md)
 
 #### Outline
 
@@ -19,6 +19,13 @@ The workings of the entire project will be documented here for future contributo
 - The first item is playlist name.
 - The second item is playlist id.
 - The third item is playlist thumbnail id.
+
+#### How to add your own playlist
+1. Visit your desired ytm site, [Beatbump](https://beatbump.io/) recommended.
+2. Search your desired playlist and open it.
+3. Get the playlist id from the link of the playlist.
+4. Get the thumbnail id from the image link of the thumbnail.
+5. Add to the [database](https://github.com/n-ce/ytify/wiki/ytm_pls) by following the outline above.
 
 #### Develop
 Here's an example implementation in js that converts the text to array to an array of objects.
