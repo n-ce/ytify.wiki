@@ -5,6 +5,11 @@
         "invidious": "https://invidious.lunar.icu",
         "image": "https://piped-proxy.lunar.icu"
     },
+    "privacydev.net 🇫🇷": {
+        "piped": "https://api.piped.privacydev.net",
+        "invidious": "https://invidious.privacydev.net",
+        "image": "https://proxy.piped.privacydev.net"
+    },
     "projectsegfau.lt 🇫🇷": {
         "piped": "https://api.piped.projectsegfau.lt",
         "invidious": "https://invidious.projectsegfau.lt",
