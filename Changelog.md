@@ -1,3 +1,10 @@
+**v6.8.5**
+- 2.5x, 3x & 3.5x playback speed added.
+- change default image proxy from lunar.icu to leptons.xyz.
+
+**v6.8.4**
+- Playlist Thumbnail Fix
+
 **v6.8.3**
 - Fixed Duplicate Search Results when sorted by time
 - Community Highlights => Featured Playlists
