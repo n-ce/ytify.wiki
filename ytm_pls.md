@@ -19,7 +19,11 @@ Electronic Bliss
 RDCLAK5uy_nOha9Uq4l7E2r4ZjujKFFlBfbFevTQ048
 IKdWt12JJahYWkNQB0Ids-_Rg-WDVI_lxwBGbj8ZeimbKggaT-LonXnKqOhKr8pB_qKndx9ohkgobA
 
-Modern Rock Hits
+Hip Hop Essentials
+RDCLAK5uy_mVRuj5egfh21e-pXyA3ymx_0p4Xlg-c0I
+NkAuWNrQyCpqA9hLRv26HbSLYu6QQY8gZRFpEGi3OgJaGWKlILEoeoN8FJqh_kuQPdrBYffI-XDinnc
+
+Modern Rock
 RDCLAK5uy_l3PeyHeqJh1dR78WjfsMJwRHJx9ofMvvc
 ND3Jmh2yGqIe9EuL113Vei3pvrqeCciqnuLGP6pSjQAszyV-dBl9qozsTNBkP5GYL3FaEegRMHXgZp8k
 
