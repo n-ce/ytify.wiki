@@ -23,6 +23,10 @@ Modern Rock Hits
 RDCLAK5uy_l3PeyHeqJh1dR78WjfsMJwRHJx9ofMvvc
 ND3Jmh2yGqIe9EuL113Vei3pvrqeCciqnuLGP6pSjQAszyV-dBl9qozsTNBkP5GYL3FaEegRMHXgZp8k
 
+Smoothestest Jazz
+RDCLAK5uy_nm4NA8cldZNPqj1D0ayZxfySeY89qedRs
+_fJbAPvRvDFktq7Ot97d-FPGQW3zkOpcxgb-B369Tq9h7fVm5LpUWJoea-fuZ0FbWQFdTfhSzqKmOnI
+
 K-Pop x Pop
 RDCLAK5uy_kK1214coG2wDoa17z-5fn6eXYKm-61WP8
 Xx-YpoV0vczlPwwBSnGFds_2vz9_swvgAnoPeiipIC9ap_1QrazOVRauutE3IocqA61rPUP_pMEN_5TR
