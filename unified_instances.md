@@ -12,6 +12,12 @@
         "image": "https://proxy.piped.projectsegfau.lt",
         "timezone": "GMT+2"
     },
+    "privacydev.net 🇫🇷": {
+        "piped": "https://api.piped.privacydev.net",
+        "invidious": "https://invidious.privacydev.net",
+        "image": "https://proxy.piped.privacydev.net",
+        "timezone": "GMT+2"
+    },
     "drgns.space 🇺🇸": {
         "piped": "https://pipedapi.drgns.space",
         "invidious": "https://invidious.drgns.space",
