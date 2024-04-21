@@ -10,8 +10,7 @@
     piped: "https://api.piped.projectsegfau.lt",
     invidious: "https://invidious.projectsegfau.lt",
     image: "https://proxy.piped.projectsegfau.lt"
-  },
-  {
+  }, {
     name: "drgns.space 🇺🇸",
     piped: "https://pipedapi.drgns.space",
     invidious: "https://invidious.drgns.space",
