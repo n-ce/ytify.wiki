@@ -1,3 +1,18 @@
+**v6.9.0**
+- Unified Instance Architechture.
+- Subtitle support reimplemented (use any of the non custom instances to enable).
+- Featured Playlists can now be turned off through settings.
+- Bottom Navigation can now be turned on through settings.
+- AutoQueue transfered to Upcoming page and improved its algorithm.
+- Filter greater than 10min button in Queue.
+- Make Queue Buttons layout same as List Buttons Layout.
+- Queues are now shareable online with anyone.
+- Fixed Queue remove bug.
+- Fixed duplicate items in Playlists while scrolling to bottom.
+- Fixed PlayButton Touch Conflict with ProgressTrack.
+- Make Playback Speed persist across streams.
+- Updated Packages, Icons & Various other Fixes and Improvements.
+
 **v6.8.5**
 - 2.5x, 3x & 3.5x playback speed added.
 - change default image proxy from lunar.icu to leptons.xyz.
@@ -17,7 +32,7 @@
 **v6.8.1**
 - Channel View Fix in Library
 
-**v6.8**
+**v6.8.0**
 - NEW : Auto-Queue (enabled by default, can be toggled in settings)
 - NEW : Lazy Load Images (disabled by default, can be toggled in settings)
 - Removed channel avatar support
