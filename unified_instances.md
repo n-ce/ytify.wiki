@@ -23,5 +23,11 @@
         "piped": "https://api.piped.projectsegfau.lt",
         "invidious": "https://invidious.projectsegfau.lt",
         "image": "https://proxy.piped.projectsegfau.lt"
+    },
+    {
+        "name": "privacydev.net 🇫🇷",
+        "piped": "https://api.piped.privacydev.net",
+        "invidious": "https://invidious.privacydev.net",
+        "image": "https://proxy.piped.privacydev.net"
     }
 ]
