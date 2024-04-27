@@ -25,10 +25,22 @@
         "image": "https://proxy.piped.projectsegfau.lt"
     },
     {
+        "name": "projectsegfau.lt 🇮🇳",
+        "piped": "https://pipedapi.in.projectsegfau.lt",
+        "invidious": "https://inv.in.projectsegfau.lt",
+        "image": "https://pipedproxy.in.projectsegfau.lt"
+    },
+    {
         "name": "reallyaweso.me 🇩🇪",
         "piped": "https://pipedapi.reallyaweso.me",
         "invidious": "https://invidious.reallyaweso.me",
         "image": "https://pipedproxy.reallyaweso.me"
+    },
+    {
+        "name": "darkness.services 🇺🇸",
+        "piped": "https://pipedapi.darkness.services",
+        "invidious": "https://invidious.darkness.services",
+        "image": "https://pipedproxy.darkness.services"
     },
     {
         "name": "privacydev.net 🇫🇷",
