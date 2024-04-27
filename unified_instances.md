@@ -25,6 +25,12 @@
         "image": "https://proxy.piped.projectsegfau.lt"
     },
     {
+        "name": "reallyaweso.me 🇩🇪",
+        "piped": "https://pipedapi.reallyaweso.me",
+        "invidious": "https://invidious.reallyaweso.me",
+        "image": "https://pipedproxy.reallyaweso.me"
+    },
+{
         "name": "privacydev.net 🇫🇷",
         "piped": "https://api.piped.privacydev.net",
         "invidious": "https://invidious.privacydev.net",
