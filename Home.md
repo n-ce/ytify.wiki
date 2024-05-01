@@ -8,6 +8,16 @@ The workings of the entire project will be documented here for future contributo
 # Audio Events
 # Library
 # Queue
+# Icons
+To modify icons in the project, one has to first sync with the full icon base by
+- Visiting https://remixicon.com/collection
+- Press Back to go to https://remixicon.com
+- Start Searching & Selecting all icons from the [remixicon.css](https://github.com/n-ce/ytify/blob/main/src/stylesheets/remixicon.css) file.
+- When you are done, go back to the /collection by pressing Forward.
+- Now Press on `Download Fonts` Button which will download a zip.
+- Extract only the `remixicon.css` and `remixicon.woff2` files.
+- Now you can replace them with the original files in the project.
+
 # Featured Playlists
 [`Dataset`](https://github.com/n-ce/ytify/wiki/ytm_pls) / [`Raw`](https://raw.githubusercontent.com/wiki/n-ce/ytify/ytm_pls.md)
 
