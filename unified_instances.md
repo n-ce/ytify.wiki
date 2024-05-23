@@ -19,12 +19,6 @@
         "image": "https://pipedproxy.darkness.services"
     },
     {
-        "name": "lunar.icu 🇩🇪",
-        "piped": "https://piped-api.lunar.icu",
-        "invidious": "https://invidious.lunar.icu",
-        "image": "https://piped-proxy.lunar.icu"
-    },
-    {
         "name": "reallyaweso.me 🇩🇪",
         "piped": "https://pipedapi.reallyaweso.me",
         "invidious": "https://invidious.reallyaweso.me",
