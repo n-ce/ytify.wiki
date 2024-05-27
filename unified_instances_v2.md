@@ -29,17 +29,10 @@
         "pipedproxy"
     ],
     [
-        "projectsegfau.lt",
+        "privacydev.net",
         "🇫🇷",
         "api.piped",
         "invidious",
         "proxy.piped"
-    ],
-    [
-        "projectsegfau.lt",
-        "🇮🇳",
-        "pipedapi.in",
-        "inv.in",
-        "pipedproxy.in"
     ]
 ]
