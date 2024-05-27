@@ -30,12 +30,5 @@
         "invidious": "https://invidious.projectsegfau.lt",
         "image": "https://proxy.piped.projectsegfau.lt"
 
-    },
-    {
-        "name": "projectsegfau.lt 🇮🇳",
-        "piped": "https://pipedapi.in.projectsegfau.lt",
-        "invidious": "https://inv.in.projectsegfau.lt",
-        "image": "https://pipedproxy.in.projectsegfau.lt"
-
     }
 ]
