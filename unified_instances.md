@@ -1,12 +1,6 @@
 ```
 [
     {
-        "name": "drgns.space 🇺🇸",
-        "piped": "https://pipedapi.drgns.space",
-        "invidious": "https://invidious.drgns.space",
-        "image": "https://pipedproxy.drgns.space"
-    },
-    {
         "name": "ggtyler.dev 🇺🇸",
         "piped": "https://piapi.ggtyler.dev",
         "invidious": "https://iv.ggtyler.dev",
