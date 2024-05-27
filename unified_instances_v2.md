@@ -1,0 +1,45 @@
+```js
+[
+    [
+        "ggtyler.dev",
+        "🇺🇸",
+        "piapi",
+        "iv",
+        "piproxy"
+    ],
+    [
+        "darkness.services",
+        "🇺🇸",
+        "pipedapi",
+        "invidious",
+        "pipedproxy"
+    ],
+    [
+        "drgns.space",
+        "🇺🇸",
+        "pipedapi",
+        "invidious",
+        "pipedproxy"
+    ],
+    [
+        "reallyaweso.me",
+        "🇩🇪",
+        "pipedapi",
+        "invidious",
+        "pipedproxy"
+    ],
+    [
+        "projectsegfau.lt",
+        "🇫🇷",
+        "api.piped",
+        "invidious",
+        "proxy.piped"
+    ],
+    [
+        "projectsegfau.lt",
+        "🇮🇳",
+        "pipedapi.in",
+        "inv.in",
+        "pipedproxy.in"
+    ]
+]
