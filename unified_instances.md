@@ -1,6 +1,12 @@
 ```
 [
     {
+        "name": "drgns.space 🇺🇸",
+        "piped": "https://pipedapi.drgns.space",
+        "invidious": "https://invidious.drgns.space",
+        "image": "https://pipedproxy.drgns.space"
+    },
+    {
         "name": "darkness.services 🇺🇸",
         "piped": "https://pipedapi.darkness.services",
         "invidious": "https://invidious.darkness.services",
@@ -11,12 +17,6 @@
         "piped": "https://piapi.ggtyler.dev",
         "invidious": "https://iv.ggtyler.dev",
         "image": "https://piproxy.ggtyler.dev"
-    },
-    {
-        "name": "drgns.space 🇺🇸",
-        "piped": "https://pipedapi.drgns.space",
-        "invidious": "https://invidious.drgns.space",
-        "image": "https://pipedproxy.drgns.space"
     },
     {
         "name": "reallyaweso.me 🇩🇪",
