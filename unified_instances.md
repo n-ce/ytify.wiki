@@ -46,12 +46,12 @@
         "name": "projectsegfau.lt 🇺🇸",
         "piped": "https://pipedapi.us.projectsegfau.lt",
         "invidious": "https://inv.us.projectsegfau.lt",
-        "image": "https://proxy.piped.projectsegfau.lt"
+        "image": "https://pipedproxy.us.projectsegfau.lt"
     },
     {
         "name": "reallyaweso.me 🇩🇪",
         "piped": "https://pipedapi.reallyaweso.me",
         "invidious": "https://invidious.reallyaweso.me",
         "image": "https://pipedproxy.reallyaweso.me"
-    },
+    }
 ]
