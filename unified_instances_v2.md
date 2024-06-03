@@ -22,6 +22,13 @@
         "pipedproxy"
     ],
     [
+        "lunar.icu",
+        "🇩🇪",
+        "piped-api",
+        "invidious",
+        "piped-proxy"
+    ],
+    [
         "reallyaweso.me",
         "🇩🇪",
         "pipedapi",
