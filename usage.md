@@ -1,12 +1,21 @@
 
 <li>You can copy any youtube video link and enter it into the search bar to automatically start playing the audio.</li>
 <li>You can also install it as an app, after which the app will start showing in the share menu whenever you share something, you can share any youtube link into it and it will play it.</li>
-<li>While you can continue to use ytify without even touching the library, for a more personal experience you can move over to the <b>Library</b> tab</li>
+<li>While you can continue to use ytify without even touching the <b>Library</b>, but it is recommended for a more personal experience</li>
 <li>ytify is built from the very start to use the lowest amount of bandwidth possible, it can play audio on very slow internet speeds.</li>
-<li> You can even turn off all thumbnails in settings, which saves bandwidth and speeds up the experience on lesser computationally capable devices</li>
-<li>Whatever you listen to gets saved to history (in library)</li>
-<li>Have you seen the list of videos that appear below every youtube video you are watching? These are known as <i>recommended videos</i> and ytify stores this as well but not in your history, it collects the recommendations and showcases a subset of them to you in 'Discover'.</li>
+<li>You can even turn off all thumbnails in settings, which saves bandwidth and speeds up the experience.</li>
+<li>Whatever you listen to gets saved to History (in Library).</li>
+<li>Have you seen the list of videos that appear below every youtube video you are watching? These are known as <i>recommended videos</i> and ytify stores this as well but not in your History, it collects the recommendations and showcases a subset of them to you in 'Discover'.</li>
 <li> You can turn off saving history & discoveries in settings for a more clean slate experience. </li>
+<li> When you click on a 3 dot button of a stream, it opens up a menu of actions you can take on the stream</li>
+<li> One of those actions is <b>Add To</b>, which lets you add that stream to a list of your choice</li>
+<li> We call playlists in ytify as collections. This is done to distinguish between youtube's own playlists.<li>
+<li> If you subscribe to a youtube playlist it remains a playlist, you cannot modify anything in it other than unsubscribe.</li>
+<li> If you import a youtube playlist it becomes a ytify collection, you can rename it, remove and add streams to it freely.<li>
+<li> There are some pre-existing collections that cannot be deleted, these are History, Discover, Favorites and Listen Later.</li>
+<li> Listen Later is like bookmarks but for streams you want to listen to, just not right now.<li>
+<li>You can turn these hints off here, since these hints are fetched online that would reduce one network request. Beware : You have to clear settings data in order to regain access to hints.</li>
+
 <style>
 ul {
   margin: 0;
