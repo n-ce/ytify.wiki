@@ -9,9 +9,9 @@
 <li> You can turn off saving history & discoveries in settings for a more clean slate experience. </li>
 <li> When you click on a 3 dot button of a stream, it opens up a menu of actions you can take on the stream</li>
 <li> One of those actions is <b>Add To</b>, which lets you add that stream to a list of your choice</li>
-<li> We call playlists in ytify as collections. This is done to distinguish between youtube's own playlists.<li>
+<li> We call playlists in ytify as collections. This is done to distinguish between youtube's own playlists.</li>
 <li> If you subscribe to a youtube playlist it remains a playlist, you cannot modify anything in it other than unsubscribe.</li>
-<li> If you import a youtube playlist it becomes a ytify collection, you can rename it, remove and add streams to it freely.<li>
+<li> If you import a youtube playlist it becomes a ytify collection, you can rename it, remove and add streams to it freely.</li>
 <li> There are some pre-existing collections that cannot be deleted, these are History, Discover, Favorites and Listen Later.</li>
 <li> Listen Later is like bookmarks but for streams you want to listen to, just not right now.</li>
 <li>You can turn these hints off here, since these hints are fetched online that would reduce one network request. Beware : You have to clear settings data in order to regain access to hints.</li>
