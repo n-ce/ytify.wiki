@@ -13,7 +13,7 @@
 <li> If you subscribe to a youtube playlist it remains a playlist, you cannot modify anything in it other than unsubscribe.</li>
 <li> If you import a youtube playlist it becomes a ytify collection, you can rename it, remove and add streams to it freely.<li>
 <li> There are some pre-existing collections that cannot be deleted, these are History, Discover, Favorites and Listen Later.</li>
-<li> Listen Later is like bookmarks but for streams you want to listen to, just not right now.<li>
+<li> Listen Later is like bookmarks but for streams you want to listen to, just not right now.</li>
 <li>You can turn these hints off here, since these hints are fetched online that would reduce one network request. Beware : You have to clear settings data in order to regain access to hints.</li>
 
 <style>
