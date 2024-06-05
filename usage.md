@@ -15,7 +15,7 @@
 <li> There are some pre-existing collections that cannot be deleted, these are History, Discover, Favorites and Listen Later.</li>
 <li> Listen Later is like bookmarks but for streams you want to listen to, just not right now.</li>
 <li> The entire library is stored in your browser data using Local Storage. A usual library is around 1MB in size. You should always take a backup of this data through the available export button.</li>
-<li>You can turn these hints off here, since these hints are fetched online that would reduce one network request. Beware : You have to clear settings data in order to regain access to hints.</li>
+<li>You can turn these hints off by clicking <b>HERE</b>, since these hints are fetched online that would reduce one network request. Beware : You have to restore settings data in order to regain access to hints.</li>
 
 <style>
 ul {
