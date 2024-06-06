@@ -18,18 +18,19 @@
 <li>You can turn these hints off by clicking <b id="offHints">HERE</b>, since these hints are fetched online that would reduce one network request. You have to restore settings data in order to regain access to hints.</li>
 
 <style>
-ul {
-  margin: 0;
-  padding: 0;
-  list-style-type: none;
-
-  li {
-    margin: 4% 0;
-    background: var(--onBg);
-    color: inherit;
-    padding: 1rem;
-    box-shadow: var(--shadow);
-    border-radius: var(--roundness);
+#searchlist{
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    li {
+      margin: 4% 0;
+      background: var(--onBg);
+      color: inherit;
+      padding: 1rem;
+      box-shadow: var(--shadow);
+      border-radius: var(--roundness);
+    }
   }
 }
 </style>
