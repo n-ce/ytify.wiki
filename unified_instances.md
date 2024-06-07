@@ -1,12 +1,6 @@
 ```
 [
     {
-        "name": "lunar.icu 🇩🇪",
-        "piped": "https://piped-api.lunar.icu",
-        "invidious": "https://invidious.lunar.icu",
-        "image": "https://piped-proxy.lunar.icu"
-    },
-    {
         "name": "drgns.space 🇺🇸",
         "piped": "https://pipedapi.drgns.space",
         "invidious": "https://invidious.drgns.space",
@@ -47,6 +41,12 @@
         "piped": "https://pipedapi.us.projectsegfau.lt",
         "invidious": "https://inv.us.projectsegfau.lt",
         "image": "https://pipedproxy.us.projectsegfau.lt"
+    },
+    {
+        "name": "lunar.icu 🇩🇪",
+        "piped": "https://piped-api.lunar.icu",
+        "invidious": "https://invidious.lunar.icu",
+        "image": "https://piped-proxy.lunar.icu"
     },
     {
         "name": "reallyaweso.me 🇩🇪",
