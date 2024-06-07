@@ -12,12 +12,7 @@
         "invidious": "https://invidious.darkness.services",
         "image": "https://pipedproxy.darkness.services"
     },
-    {
-        "name": "ggtyler.dev 🇺🇸",
-        "piped": "https://piapi.ggtyler.dev",
-        "invidious": "https://iv.ggtyler.dev",
-        "image": "https://piproxy.ggtyler.dev"
-    },
+    
     {
         "name": "privacydev.net 🇫🇷",
         "piped": "https://api.piped.privacydev.net",
@@ -41,6 +36,12 @@
         "piped": "https://pipedapi.us.projectsegfau.lt",
         "invidious": "https://inv.us.projectsegfau.lt",
         "image": "https://pipedproxy.us.projectsegfau.lt"
+    },
+    {
+        "name": "ggtyler.dev 🇺🇸",
+        "piped": "https://piapi.ggtyler.dev",
+        "invidious": "https://iv.ggtyler.dev",
+        "image": "https://piproxy.ggtyler.dev"
     },
     {
         "name": "lunar.icu 🇩🇪",
