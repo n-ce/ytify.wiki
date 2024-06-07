@@ -13,6 +13,12 @@
         "image": "https://pipedproxy.drgns.space"
     },
     {
+        "name": "reallyaweso.me 🇩🇪",
+        "piped": "https://pipedapi.reallyaweso.me",
+        "invidious": "https://invidious.reallyaweso.me",
+        "image": "https://pipedproxy.reallyaweso.me"
+    },
+    {
         "name": "darkness.services 🇺🇸",
         "piped": "https://pipedapi.darkness.services",
         "invidious": "https://invidious.darkness.services",
@@ -54,11 +60,5 @@
         "piped": "https://piped-api.lunar.icu",
         "invidious": "https://invidious.lunar.icu",
         "image": "https://piped-proxy.lunar.icu"
-    },
-    {
-        "name": "reallyaweso.me 🇩🇪",
-        "piped": "https://pipedapi.reallyaweso.me",
-        "invidious": "https://invidious.reallyaweso.me",
-        "image": "https://pipedproxy.reallyaweso.me"
     }
 ]
