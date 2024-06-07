@@ -1,10 +1,10 @@
 ```
 [
     {
-        "name": "private.coffee 🇦🇹",
-        "piped": "https://api.piped.private.coffee",
-        "invidious": "https://invidious.private.coffee",
-        "image": "https://proxy.piped.private.coffee"
+        "name": "reallyaweso.me 🇩🇪",
+        "piped": "https://pipedapi.reallyaweso.me",
+        "invidious": "https://invidious.reallyaweso.me",
+        "image": "https://pipedproxy.reallyaweso.me"
     },
     {
         "name": "drgns.space 🇺🇸",
@@ -13,18 +13,17 @@
         "image": "https://pipedproxy.drgns.space"
     },
     {
-        "name": "reallyaweso.me 🇩🇪",
-        "piped": "https://pipedapi.reallyaweso.me",
-        "invidious": "https://invidious.reallyaweso.me",
-        "image": "https://pipedproxy.reallyaweso.me"
+        "name": "private.coffee 🇦🇹",
+        "piped": "https://api.piped.private.coffee",
+        "invidious": "https://invidious.private.coffee",
+        "image": "https://proxy.piped.private.coffee"
     },
     {
         "name": "darkness.services 🇺🇸",
         "piped": "https://pipedapi.darkness.services",
         "invidious": "https://invidious.darkness.services",
         "image": "https://pipedproxy.darkness.services"
-    },
-    
+    },    
     {
         "name": "privacydev.net 🇫🇷",
         "piped": "https://api.piped.privacydev.net",
