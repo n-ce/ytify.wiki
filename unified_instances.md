@@ -1,6 +1,12 @@
 ```
 [
     {
+        "name": "private.coffee 🇦🇹",
+        "piped": "https://api.piped.private.coffee",
+        "invidious": "https://invidious.private.coffee",
+        "image": "https://proxy.piped.private.coffee"
+    },
+    {
         "name": "drgns.space 🇺🇸",
         "piped": "https://pipedapi.drgns.space",
         "invidious": "https://invidious.drgns.space",
@@ -54,11 +60,5 @@
         "piped": "https://pipedapi.reallyaweso.me",
         "invidious": "https://invidious.reallyaweso.me",
         "image": "https://pipedproxy.reallyaweso.me"
-    },
-{
-        "name": "private.coffee",
-        "piped": "https://api.piped.private.coffee",
-        "invidious": "https://invidious.private.coffee",
-        "image": "https://proxy.piped.private.coffee"
     }
 ]
