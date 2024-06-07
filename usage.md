@@ -1,4 +1,4 @@
-<li>Welcome to ytify, a free audio streaming platform for everyone. A lightweight, minimal and fast experience for those who listen. Let's get started with some usage hints here below.</li>
+<li>Welcome to ytify, a fast, lightweight, minimal and free audio streaming  platform. Let's get started with some usage hints here below.</li>
 <li>You can copy any youtube video link and enter it into the search bar to automatically start playing the audio.</li>
 <li>You can also install it as an app, after which the app will start showing in the share menu whenever you share something, you can share any youtube link into it and it will play it.</li>
 <li>While you can continue to use ytify without even touching the <b>Library</b>, but for a more personal experience it is recommended.</li>
