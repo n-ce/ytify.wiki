@@ -1,4 +1,3 @@
-<li>Welcome to ytify, a fast, lightweight, minimal and free audio streaming  platform. Let's get started with some usage hints here below.</li>
 <li>You can copy any youtube video link and enter it into the search bar to automatically start playing the audio.</li>
 <li>You can also install it as an app, after which the app will start showing in the share menu whenever you share something, you can share any youtube link into it and it will play it.</li>
 <li>While you can continue to use ytify without even touching the <b>Library</b>, but for a more personal experience it is recommended.</li>
@@ -15,22 +14,4 @@
 <li> There are some pre-existing collections that cannot be deleted, these are History, Discover, Favorites and Listen Later.</li>
 <li> Listen Later is like bookmarks but for streams you want to listen to, just not right now.</li>
 <li> The entire library is stored in your browser data using Local Storage. A usual library is around 1MB in size. You should always take a backup of this data through the available export button.</li>
-<li>You can turn these hints off by clicking <b id="offHints">HERE</b>, since these hints are fetched online that would reduce one network request. You have to restore settings data in order to regain access to hints.</li>
-
-<style>
-#searchlist{
-  ul {
-    margin: 0;
-    padding: 0;
-    list-style-type: none;
-    li {
-      margin: 4% 0;
-      background: var(--onBg);
-      color: inherit;
-      padding: 1rem;
-      box-shadow: var(--shadow);
-      border-radius: var(--roundness);
-    }
-  }
-}
-</style>
+<li>If you face a blank screen bug and you don't want to clear your library data, you may open [https://ytify.netlify.app?reset](https://ytify.netlify.app?reset) which will reset everything but the library.</li>
