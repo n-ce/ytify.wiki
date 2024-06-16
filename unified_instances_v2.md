@@ -1,21 +1,35 @@
 ```js
 [
     [
-        "ggtyler.dev",
-        "🇺🇸",
-        "piapi",
-        "iv",
-        "piproxy"
+        "reallyaweso.me",
+        "🇩🇪",
+        "pipedapi",
+        "invidious",
+        "pipedproxy"
     ],
     [
-        "darkness.services",
+        "private.coffee",
+        "🇦🇹",
+        "api.piped",
+        "invidious",
+        "https://proxy.piped"
+    ],
+    [
+        "privacydev.net",
+        "🇫🇷",
+        "api.piped",
+        "invidious",
+        "proxy.piped"
+    ],
+    [
+        "drgns.space",
         "🇺🇸",
         "pipedapi",
         "invidious",
         "pipedproxy"
     ],
     [
-        "drgns.space",
+        "darkness.services",
         "🇺🇸",
         "pipedapi",
         "invidious",
@@ -29,17 +43,31 @@
         "piped-proxy"
     ],
     [
-        "reallyaweso.me",
-        "🇩🇪",
-        "pipedapi",
-        "invidious",
-        "pipedproxy"
+        "ggtyler.dev",
+        "🇺🇸",
+        "piapi",
+        "iv",
+        "piproxy"
     ],
     [
-        "privacydev.net",
+        "projectsegfau.lt",
         "🇫🇷",
         "api.piped",
         "invidious",
         "proxy.piped"
+    ],
+    [
+        "projectsegfau.lt",
+        "🇮🇳",
+        "pipedapi.in",
+        "inv.in",
+        "pipedproxy.in"
+    ],
+    [
+        "projectsegfau.lt",
+        "🇺🇸",
+        "pipedapi.us",
+        "inv.us",
+        "pipedproxy.us"
     ]
 ]
