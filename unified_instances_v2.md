@@ -12,7 +12,7 @@
         "🇦🇹",
         "api.piped",
         "invidious",
-        "https://proxy.piped"
+        "proxy.piped"
     ],
     [
         "privacydev.net",
