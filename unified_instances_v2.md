@@ -1,6 +1,13 @@
 ```js
 [
     [
+        "privacydev.net",
+        "🇫🇷",
+        "api.piped",
+        "invidious",
+        "proxy.piped"
+    ],
+    [
         "reallyaweso.me",
         "🇩🇪",
         "pipedapi",
@@ -13,14 +20,7 @@
         "api.piped",
         "invidious",
         "proxy.piped"
-    ],
-    [
-        "privacydev.net",
-        "🇫🇷",
-        "api.piped",
-        "invidious",
-        "proxy.piped"
-    ],
+    ],  
     [
         "drgns.space",
         "🇺🇸",
