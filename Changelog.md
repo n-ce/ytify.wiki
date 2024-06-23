@@ -1,3 +1,17 @@
+**v6.9.4**
+- Play Next (by @Tyritt)
+
+**v6.9.3**
+- Set the first non custom instance as default
+
+**v6.9.2**
+- Bottom Navigation for Portrait mode is now Reverse Navigation supporting both Portrait & Landscape modes.
+
+**v6.9.1**
+- Removed Search Button.
+- Added CTRL+K keyboard shortcut for Search bar.
+- Improve long changelog rendering.
+
 **v6.9.0**
 - Unified Instance Architechture.
 - Subtitle support reimplemented (use any of the non custom instances to enable).
