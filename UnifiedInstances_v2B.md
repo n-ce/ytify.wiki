@@ -1,6 +1,12 @@
 ```
 [
     [
+        "private.coffee",
+        "🇦🇹",
+        "api.piped",
+        "invidious"
+    ],
+    [
         "privacydev.net",
         "🇫🇷",
         "api.piped",
@@ -11,13 +17,7 @@
         "🇩🇪",
         "pipedapi",
         "invidious"
-    ],
-    [
-        "private.coffee",
-        "🇦🇹",
-        "api.piped",
-        "invidious"
-    ],
+    ],  
     [
         "drgns.space",
         "🇺🇸",
