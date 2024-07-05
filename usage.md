@@ -16,3 +16,8 @@
 - The entire library is stored in your browser data using Local Storage. A usual library is around 1MB in size. You should always take a backup of this data through the available export button.
 - If you face a blank screen bug and you don't want to clear your library data, you may open https://ytify.netlify.app?reset 
 which will reset everything but the library.
+- Ways of Reporting Bugs :
+  - [Github Issues](https://github.com/n-ce/ytify/issues) (Prefered for Feature Requests)
+  - Directly through the web app [settings](https://ytify.netlify.app/settings), No registration required.
+  - [Telegram](https://t.me/ytifytg) (Prefered for bugs)
+  - [Matrix](https://matrix.to/#/#ytify:matrix.org)
