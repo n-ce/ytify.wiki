@@ -1,11 +1,17 @@
 ```
 [
     [
-        "reallyaweso.me",
-        "🇩🇪",
+        "projectsegfau.lt",
+        "🇫🇷",
+        "api.piped",
+        "invidious"
+    ],
+    [
+        "drgns.space",
+        "🇺🇸",
         "pipedapi",
         "invidious"
-    ],  
+    ],    
     [
         "private.coffee",
         "🇦🇹",
@@ -17,19 +23,19 @@
         "🇫🇷",
         "api.piped",
         "invidious"
-    ],
-    [
-        "drgns.space",
-        "🇺🇸",
-        "pipedapi",
-        "invidious"
-    ],
+    ],   
     [
         "darkness.services",
         "🇺🇸",
         "pipedapi",
         "invidious"
     ],
+    [
+        "reallyaweso.me",
+        "🇩🇪",
+        "pipedapi",
+        "invidious"
+    ],  
     [
         "lunar.icu",
         "🇩🇪",
@@ -41,12 +47,6 @@
         "🇺🇸",
         "piapi",
         "iv"
-    ],
-    [
-        "projectsegfau.lt",
-        "🇫🇷",
-        "api.piped",
-        "invidious"
     ],
     [
         "projectsegfau.lt",
