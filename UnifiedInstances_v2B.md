@@ -1,6 +1,12 @@
 ```
 [
     [
+        "reallyaweso.me",
+        "🇩🇪",
+        "pipedapi",
+        "invidious"
+    ],  
+    [
         "private.coffee",
         "🇦🇹",
         "api.piped",
@@ -12,12 +18,6 @@
         "api.piped",
         "invidious"
     ],
-    [
-        "reallyaweso.me",
-        "🇩🇪",
-        "pipedapi",
-        "invidious"
-    ],  
     [
         "drgns.space",
         "🇺🇸",
