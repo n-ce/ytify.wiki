@@ -1,17 +1,11 @@
 ```
 [
     [
-        "projectsegfau.lt",
-        "🇫🇷",
-        "api.piped",
-        "invidious"
-    ],
-    [
         "drgns.space",
         "🇺🇸",
         "pipedapi",
         "invidious"
-    ],    
+    ],
     [
         "private.coffee",
         "🇦🇹",
@@ -47,6 +41,12 @@
         "🇺🇸",
         "piapi",
         "iv"
+    ],
+    [
+        "projectsegfau.lt",
+        "🇫🇷",
+        "api.piped",
+        "invidious"
     ],
     [
         "projectsegfau.lt",
