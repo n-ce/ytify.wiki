@@ -1,3 +1,25 @@
+**v7.0.1**
+- Fix Proxying & Link Host
+- Add link to 6.9.4 Lite Version in Settings
+
+**v7.0.0**
+- New & Improved User Interface.
+- Faster & Smoother User Experience with new features.
+- Channel & Playlist Subscription Support.
+- Support for Importing Playlists from Piped. (Settings>Library)
+- Your playlists/collections are now shareable with share link accessible via the share button.
+- Channels Subscription Feed.
+- Upcoming Queue Sorting Support. (Thanks @Tyritt for Core Logic)
+- Link Preview Support on Social Media.
+- Live Streams Support.
+- Lots of Other Improvements and Bug Fixes have been made.
+- Recommended to take a backup of your Library before updating. (Click on Later>Library>Export)
+- Open https://ytify.netlify.app?reset 
+ incase of update failures.
+- Thanks to generous members of our @ytifytg community on telegram for their feedback.
+- Thanks to users who have shared feature and improvement requests anonymously via settings.
+- Thanks to @owencz1998 for MiniPlayer idea.
+
 **v6.9.4**
 - Play Next (by @Tyritt)
 
