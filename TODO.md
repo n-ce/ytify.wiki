@@ -1,3 +1,0 @@
-- Dash Support using Shaka Player
-- Native TTML Renderer
-- Caching audio using Cache API
