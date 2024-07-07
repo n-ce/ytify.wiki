@@ -1,6 +1,12 @@
 ```
 [
     [
+        "darkness.services",
+        "🇺🇸",
+        "pipedapi",
+        "invidious"
+    ],
+    [
         "drgns.space",
         "🇺🇸",
         "pipedapi",
@@ -18,12 +24,6 @@
         "api.piped",
         "invidious"
     ],   
-    [
-        "darkness.services",
-        "🇺🇸",
-        "pipedapi",
-        "invidious"
-    ],
     [
         "reallyaweso.me",
         "🇩🇪",
