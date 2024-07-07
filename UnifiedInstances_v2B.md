@@ -19,12 +19,6 @@
         "invidious"
     ],
     [
-        "drgns.space",
-        "🇺🇸",
-        "pipedapi",
-        "invidious"
-    ],
-    [
         "reallyaweso.me",
         "🇩🇪",
         "pipedapi",
