@@ -1,9 +1,21 @@
 ```
 [
     [
+        "private.coffee",
+        "🇦🇹",
+        "api.piped",
+        "invidious"
+    ],
+    [
         "darkness.services",
         "🇺🇸",
         "pipedapi",
+        "invidious"
+    ],
+    [
+        "privacydev.net",
+        "🇫🇷",
+        "api.piped",
         "invidious"
     ],
     [
@@ -12,18 +24,6 @@
         "pipedapi",
         "invidious"
     ],
-    [
-        "private.coffee",
-        "🇦🇹",
-        "api.piped",
-        "invidious"
-    ],
-    [
-        "privacydev.net",
-        "🇫🇷",
-        "api.piped",
-        "invidious"
-    ],   
     [
         "reallyaweso.me",
         "🇩🇪",
