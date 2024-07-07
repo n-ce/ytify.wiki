@@ -1,12 +1,6 @@
 ```
 [
     [
-        "kavin.rocks",
-        "🌐",
-        "pipedapi",
-        "pipedproxy"
-    ],
-    [
         "darkness.services",
         "🇺🇸",
         "pipedapi",
