@@ -5,5 +5,5 @@
         "🌐",
         "pipedapi",
         "pipedproxy"
-    ],
+    ]
 ]
