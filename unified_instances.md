@@ -10,7 +10,7 @@ lunar.icu, 🇩🇪, piped-api, invidious
 
 ggtyler.dev, 🇺🇸, piapi, iv
 
-projectsegfau.lt, 🇫🇷, api.piped, invidious"
+projectsegfau.lt, 🇫🇷, api.piped, invidious
 
 projectsegfau.lt, 🇮🇳, pipedapi.in, inv.in
 
