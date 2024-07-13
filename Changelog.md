@@ -1,3 +1,9 @@
+**v7.1.0**
+- Remove Invidious API support for Playback.
+- Added toggle `Proxy Via Invidious`.
+- Collection sharing links now use `?si=` instead of `?shareId=` 
+- Switched image proxy to `wsrv.nl`.
+
 **v7.0.1**
 - Fix Proxying & Link Host
 - Add link to 6.9.4 Lite Version in Settings
