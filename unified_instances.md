@@ -1,8 +1,8 @@
-reallyaweso.me, 🇩🇪, pipedapi, invidious
-
 private.coffee, 🇦🇹, api.piped, invidious
 
 darkness.services, 🇺🇸, pipedapi, invidious
+
+reallyaweso.me, 🇩🇪, pipedapi, invidious
 
 privacydev.net, 🇫🇷, api.piped, invidious
 
