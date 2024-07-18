@@ -1,8 +1,8 @@
+darkness.services, 🇺🇸, pipedapi, invidious
+
 projectsegfau.lt, 🇫🇷, api.piped, invidious
 
 private.coffee, 🇦🇹, api.piped, invidious
-
-darkness.services, 🇺🇸, pipedapi, invidious
 
 reallyaweso.me, 🇩🇪, pipedapi, invidious
 
