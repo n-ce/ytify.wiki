@@ -1,3 +1,12 @@
+**v7.2.0**
+- Add Artists & Albums to Library
+- Full Support for Fetching Playback data via Invidious on UIA
+- Improved Action Menu
+- Improved Library Tap Targets
+- Added Toast Notifications & Fetch Instances Toggle
+- Overall Improvements to Image processing
+- Support for injecting custom Invidious & Hyperpipe instances
+
 **v7.1.0**
 - Remove Invidious API support for Playback.
 - Added toggle `Proxy Via Invidious`.
