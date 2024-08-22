@@ -5,8 +5,11 @@ The workings of the entire project will be documented here for future contributo
 # Building
 - Since this is a Node.js Project, `npm run build` will build the project aided by Vite and the Typescript Compiler.
 # API handling
+https://github.com/n-ce/ytify/blob/main/src/scripts/api.ts
 # Playback
+https://github.com/n-ce/ytify/blob/main/src/lib/player.ts
 # Audio Events
+https://github.com/n-ce/ytify/blob/main/src/scripts/audioEvents.ts
 # Library
 ### Database Overview
 ```jsonc
@@ -61,6 +64,7 @@ The workings of the entire project will be documented here for future contributo
 
 
 # Queue
+https://github.com/n-ce/ytify/blob/main/src/scripts/queue.ts
 # Instances
 - ytify started by scraping of streaming download links from a now discontinued youtube downloader.
 
