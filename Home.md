@@ -8,6 +8,58 @@ The workings of the entire project will be documented here for future contributo
 # Playback
 # Audio Events
 # Library
+### Database Overview
+```jsonc
+{
+"collection1":{},
+"collection2":{},
+/* ........., */
+"history":{},
+"discover":{},
+"favorites":{},
+"listenLater":{},
+"channels":{},
+"playlists":{},
+}
+```
+- Collections are renamable/deletable, while rest are known as reserved collections which cannot be deleted or renamable.
+```jsonc
+"MyCollection" : {
+"id1:string":{
+"id1":string, // 11 letter yt stream id
+"title":string,
+"duration":string, // 'HH?:MM:SS' reduces computation
+"channelUrl":string // /channel/:channelId
+},
+"id2:string":{
+"id2":string, // 11 letter yt stream id
+"title":string,
+"duration":string, // 'HH?:MM:SS' reduces computation
+"channelUrl":string // /channel/:channelId
+},
+/* ... */
+}
+```
+
+- history, favorites, discover, listenLater follow the same schema as other collections with the exception of discover having an extra `frequency` number field which keeps track of how many times it has appeared in `recommendedVideos`.
+- channels & playlists are informally known as super collections since they contain collection of collections in a way.
+```jsonc
+"channels":{
+"id":string,
+"name":string,
+"thumbnail":string // thumbnail id starting with a '/'
+},
+"playlists":{
+"id":string,
+"name":string,
+"thumbnail":string, // thumbnail id starting with a '/'
+"uploader":string
+}
+```
+- albums are special items in playlists with a name starting with 'Album - '. That is how the innertube API define them.
+- artists are special items in channels with a name starting with 'Artist - ', this text however is prepended via ytify itself.
+
+
 # Queue
 # Instances
 - ytify started by scraping of streaming download links from a now discontinued youtube downloader.
