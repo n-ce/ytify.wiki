@@ -6,6 +6,20 @@ The workings of the entire project will be documented here for future contributo
 - Since this is a Node.js Project, `npm run build` will build the project aided by Vite and the Typescript Compiler.
 # API handling
 https://github.com/n-ce/ytify/blob/main/src/scripts/api.ts
+
+The Piped API is used in retrieving
+- Search Results
+- Playlist/Channel Data
+- Mixes (Radio)
+- Playback Data
+
+The Invidious API is used in retriving
+- Sorted Search Results by Time/Views
+- Playback Data (Fallback over Piped)
+
+The HyperPipe API is used in retrieving
+- YT Music Artist Data
+
 # Playback
 https://github.com/n-ce/ytify/blob/main/src/lib/player.ts
 # Audio Events
