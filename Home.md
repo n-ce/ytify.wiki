@@ -59,7 +59,7 @@ https://github.com/n-ce/ytify/blob/main/src/scripts/audioEvents.ts
 "uploader":string
 }
 ```
-- albums are special items in playlists with a name starting with 'Album - '. That is how the innertube API define them.
+- albums are special items in playlists with a name starting with 'Album - '. That is how the Piped API defines them.
 - artists are special items in channels with a name starting with 'Artist - ', this text however is prepended via ytify itself.
 
 
