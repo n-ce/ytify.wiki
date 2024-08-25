@@ -8,17 +8,17 @@ The workings of the entire project will be documented here for future contributo
 https://github.com/n-ce/ytify/blob/main/src/scripts/api.ts
 
 The Piped API is used in retrieving
-- Search Results
-- Playlist/Channel Data
-- Mixes (Radio)
-- Playback Data
+- Search Results `/search?q={}&f={}`
+- Playlist/Channel Data `/playlist/:id` & `/channel/:id` 
+- Mixes (Radio) `/playlist/RD+:id`
+- Playback Data `/streams/:id
 
 The Invidious API is used in retriving
-- Sorted Search Results by Time/Views
-- Playback Data (Fallback over Piped)
+- Sorted Search Results by Time/Views `/api/v1/search?q={}&sort={}&page={}`
+- Playback Data (Fallback over Piped) `/api/v1/videos/:id`
 
 The HyperPipe API is used in retrieving
-- YT Music Artist Data
+- YT Music Artist Data `/channel/:id`
 
 # Playback
 https://github.com/n-ce/ytify/blob/main/src/lib/player.ts
