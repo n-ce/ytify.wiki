@@ -11,7 +11,7 @@ The Piped API is used in retrieving
 - Search Results `/search?q={}&f={}`
 - Playlist/Channel Data `/playlist/:id` & `/channel/:id` 
 - Mixes (Radio) `/playlist/RD+:id`
-- Playback Data `/streams/:id
+- Playback Data `/streams/:id`
 
 The Invidious API is used in retriving
 - Sorted Search Results by Time/Views `/api/v1/search?q={}&sort={}&page={}`
