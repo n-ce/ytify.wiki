@@ -5,7 +5,7 @@ The workings of the entire project will be documented here for future contributo
 # Building
 - Since this is a Node.js Project, `npm run build` will build the project aided by Vite and the Typescript Compiler.
 # API handling
-https://github.com/n-ce/ytify/blob/main/src/scripts/api.ts
+https://github.com/n-ce/ytify/blob/cc21a59e86908861ad28af37514d5b79700603cf/src/components/Settings.tsx#L73-L171
 
 The Piped API is used in retrieving
 - Search Results `/search?q={}&f={}`
