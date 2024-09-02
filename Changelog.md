@@ -1,23 +1,19 @@
-**v7.2.0**
+**v7.2**
 - Add Artists & Albums to Library
 - Full Support for Fetching Playback data via Invidious on UIA
 - Improved Action Menu
 - Improved Library Tap Targets
-- Added Toast Notifications & Fetch Instances Toggle
 - Overall Improvements to Image processing
 - Support for injecting custom Invidious & Hyperpipe instances
+- Lots of Refactoring to make project more maintainable.
 
-**v7.1.0**
+**v7.1**
 - Remove Invidious API support for Playback.
 - Added toggle `Proxy Via Invidious`.
 - Collection sharing links now use `?si=` instead of `?shareId=` 
 - Switched image proxy to `wsrv.nl`.
 
-**v7.0.1**
-- Fix Proxying & Link Host
-- Add link to 6.9.4 Lite Version in Settings
-
-**v7.0.0**
+**v7.0**
 - New & Improved User Interface.
 - Faster & Smoother User Experience with new features.
 - Channel & Playlist Subscription Support.
