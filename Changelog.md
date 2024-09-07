@@ -1,3 +1,8 @@
+**v7.3**
+- Removed Instance Selector
+- Concurrent Playback Testing Model for fast and reliable streaming.
+- Optimizations to import resources only when required.
+
 **v7.2**
 - Add Artists & Albums to Library
 - Full Support for Fetching Playback data via Invidious on UIA
