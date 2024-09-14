@@ -89,8 +89,8 @@ https://github.com/n-ce/ytify/blob/main/src/scripts/queue.ts
 - until like september of 2023 when the piped api underwent some changes (due to yt) that affected playback which could only be solvable by implementing dash playback. To me this was a major change, I somehow luckily stumbled upon the invidious api so i started using it just for streams (v6.5), leaving search and other api operations to piped as is.
 
 - After sometime I learnt that some hosts have both piped and invidious instances, somehow had the idea to reimplement the streams with piped but switch the playback links with their invidious counterpart (v6.9, April 2024), this actually worked and we have kept that architechture intact so far, AKA the Unified Instance Architechture.
-
 - Starting July 2024, the instances list is being maintained by [Uma](https://github.com/n-ce/Uma)
+- In September 2024 due to ongoing YT bans, the Unified Instance Architechture was deprecated in favor of Dynamic Instance Architechture which prioritizes data fetching over unification but is still built on top of the unified base list, and the list continues to be maintained by Uma.
 
 # Icons
 To modify icons in the project, one has to first sync with the full icon base by
