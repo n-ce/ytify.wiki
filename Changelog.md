@@ -1,3 +1,10 @@
+**v7.4**
+- Hybrid API handling with emergency mode
+- Add PWA share action : Play | Download
+- Remove Proxy Audio Over Invidious
+- Remove Link Previews
+- Remove Collection Sharing
+
 **v7.3**
 - Removed Instance Selector
 - Concurrent Playback Testing Model for fast and reliable streaming.
