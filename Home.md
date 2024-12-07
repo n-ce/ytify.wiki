@@ -4,6 +4,22 @@ The workings of the entire project will be documented here for future contributo
 
 # Building
 - Since this is a Node.js Project, `npm run build` will build the project aided by Vite and the Typescript Compiler.
+
+# Local Development
+- The project will by default fail network requests due to lack of several API fields, you can provide your own APIs at https://github.com/n-ce/ytify/blob/main/src/lib/store.ts
+```ts
+- player: {
+    proxy: string 
+}
+- api: {
+    piped: string[],
+    invidious: string[],
+    hyperpipe: string,
+    unified: number // no of instances with same piped & invidious domain
+  },
+- downloadAPI: string // Cobalt API
+```
+
 # API handling
 https://github.com/n-ce/ytify/blob/da64e12d97f38b13b74e9597332347d28ffa7722/src/modules/start.ts#L11-L27
 
