@@ -4,6 +4,7 @@
 - ytify is built from the very start to use the lowest amount of bandwidth possible, it can play audio on very slow internet speeds.
 - You can even turn off all thumbnails in settings, which saves bandwidth and speeds up the experience.
 - Use the Queue for smoother playback experience. (next audio in queue's playback data is prefetched while your listening to the current audio, minimizing any loading process)
+- The title of the song is a text link which you can press and hold to share current playing music.
 - Whatever you listen to gets saved to History (in Library).
 - Have you seen the list of videos that appear below every youtube video you are watching? These are known as <i>recommended videos</i> and ytify stores them and showcases a subset of them to you in 'Discover'.
 - You can turn off storing history & discoveries in settings for a more clean slate experience.
