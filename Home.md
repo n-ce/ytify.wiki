@@ -95,7 +95,8 @@ https://github.com/n-ce/ytify/blob/main/src/scripts/audioEvents.ts
 
 # Queue
 https://github.com/n-ce/ytify/blob/main/src/scripts/queue.ts
-# Instances
+
+# Data Fetching History
 - ytify started by scraping of streaming download links from a now discontinued youtube downloader.
 
 - I developed a yt-dlp backend for the same purpose for v5, which has now been discontinued in favor of 
