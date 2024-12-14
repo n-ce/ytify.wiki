@@ -1,6 +1,7 @@
 **v7.4**
-- Hybrid API handling with emergency mode
+- Hybrid API handling
 - Add PWA share action : Play | Download
+- Added Custom Color
 - Remove Proxy Audio Over Invidious
 - Remove Link Previews
 - Remove Collection Sharing
