@@ -21,6 +21,6 @@
 which will reset everything but the library.
 - Ways of Reporting Bugs :
   - [Github Issues](https://github.com/n-ce/ytify/issues)
-  - Directly through the web app [settings](https://ytify.netlify.app/settings), No registration required but One way communication so should only be used when there's no other way.
+  - Directly through the web app [settings](https://ytify.us.kg/settings), No registration required but One way communication so should only be used when there's no other way.
   - [Telegram](https://t.me/ytifytg)
   - [Matrix](https://matrix.to/#/#ytify:matrix.org)
