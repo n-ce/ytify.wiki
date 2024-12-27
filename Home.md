@@ -108,7 +108,8 @@ https://github.com/n-ce/ytify/blob/main/src/scripts/queue.ts
 - After sometime I learnt that some hosts have both piped and invidious instances, somehow had the idea to reimplement the streams with piped but switch the playback links with their invidious counterpart (v6.9, April 2024), this actually worked and we have kept that architechture intact so far, AKA the Unified Instance Architechture.
 - Starting July 2024, the instances list is being maintained by [Uma](https://github.com/n-ce/Uma)
 - In September 2024 due to ongoing YT bans, the Unified Instance Architechture was deprecated in favor of Dynamic Instance Architechture which prioritizes data fetching over unification but is still built on top of the unified base list, and the list continues to be maintained by Uma.
-- By the end of November 2024, a fallback unofficial instance was added along with an emergency mode (using download link to play, talk about coming full circle), this hybrid approach of [unified instances x dynamic instances x fallback instance x emergency mode] was perfected by the first week of December ensuring playback.
+- By the end of November 2024, a fallback unofficial instance was added along with an emergency mode powered by cobalt.
+- By the end of december, the system has successfully migrated to fully integrated automated audio testing and does not depend on a single proxy and instead functions dynamically on multiple proxies.
 
 # Icons
 To modify icons in the project, one has to first sync with the full icon base by
