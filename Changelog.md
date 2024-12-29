@@ -2,9 +2,7 @@
 - Hybrid API handling
 - Add PWA share action : Play | Download
 - Added Custom Color
-- Remove Proxy Audio Over Invidious
-- Remove Link Previews
-- Remove Collection Sharing
+- Replace Static Proxy Audio Over Invidious with Dynamic Proxying.
 
 **v7.3**
 - Removed Instance Selector
