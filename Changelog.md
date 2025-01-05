@@ -1,3 +1,7 @@
+**v7.5**
+- SuperMixes Support
+- Lyrics Support
+
 **v7.4**
 - Hybrid API handling
 - Add PWA share action : Play | Download
