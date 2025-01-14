@@ -1,3 +1,11 @@
+**v7.6**
+- Parental Controls (Parts Manager)
+- Synced Lyrics
+- Radio for Collections
+- Sorting Mode for Collections
+- Watch on ytify
+- List Previews
+
 **v7.5**
 - SuperMixes Support
 - Lyrics Support
