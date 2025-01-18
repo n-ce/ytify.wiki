@@ -16,7 +16,6 @@
 - There are some pre-existing collections that cannot be deleted, these are History, Discover, Favorites and Listen Later.
 - Listen Later is like bookmarks but for streams you want to listen to, just not right now.
 - The entire library is stored in your browser data using Local Storage. A usual library is around 1MB in size. You should always take a backup of this data through the available export button.
-- IOS users are recommended to turn on HTTP Live Streaming for compatibility reasons.
 - If you face a blank screen bug and you don't want to clear your library data, you may open https://ytify.netlify.app?reset 
 which will reset everything but the library.
 - Ways of Reporting Bugs :
