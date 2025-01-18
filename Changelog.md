@@ -1,4 +1,5 @@
 **v7.6**
+- History Pagination
 - Parental Controls (Parts Manager)
 - Synced Lyrics
 - Radio for Collections
