@@ -7,11 +7,13 @@ The workings of the entire project will be documented here for future contributo
 
 # Local Development
 - You can provide your own APIs at https://github.com/n-ce/ytify/blob/main/src/lib/store.ts
-```ts
-api: {
-  piped: string[],
-  invidious: string[],
-  hyperpipe: string
+```typescript
+export const store = {
+  api: {
+    piped: string[],
+    invidious: string[],
+    hyperpipe: string
+  }
 }
 ```
 
