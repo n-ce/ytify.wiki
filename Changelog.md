@@ -1,5 +1,5 @@
 **v7.7**
-- Translations
+- Translations by @optim77
 - Allow Duplicates Button in Queue
 
 **v7.6**
@@ -49,7 +49,7 @@
 - Support for Importing Playlists from Piped. (Settings>Library)
 - Your playlists/collections are now shareable with share link accessible via the share button.
 - Channels Subscription Feed.
-- Upcoming Queue Sorting Support. (Thanks @Tyritt for Core Logic)
+- Upcoming Queue Sorting Support by @Tyrritt
 - Link Preview Support on Social Media.
 - Live Streams Support.
 - Lots of Other Improvements and Bug Fixes have been made.
@@ -61,7 +61,7 @@
 - Thanks to @owencz1998 for MiniPlayer idea.
 
 **v6.9.4**
-- Play Next (by @Tyritt)
+- Play Next by @Tyrritt
 
 **v6.9.3**
 - Set the first non custom instance as default
@@ -172,7 +172,7 @@
 - Remove From Queue Button
 
 **v5.15**
-- Volume Controls
+- Volume Controls by @udara98
 
 **v5.14**
 - Tabbed Navigation
