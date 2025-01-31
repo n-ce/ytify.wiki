@@ -1,10 +1,15 @@
+**v7.7
+- Translations
+- Allow Duplicates Button in Queue
+
 **v7.6**
-- History Pagination
+- Pagination for Reserved Collections
 - Parental Controls (Parts Manager)
 - Synced Lyrics
 - Radio for Collections
 - Sorting Mode for Collections
 - Watch on ytify
+- Stable Volume
 - List Previews
 
 **v7.5**
@@ -15,7 +20,7 @@
 - Hybrid API handling
 - Add PWA share action : Play | Download
 - Added Custom Color
-- Replace Static Proxy Audio Over Invidious with Dynamic Proxying.
+- Replace Static 'Proxy Audio Over Invidious' with Dynamic Proxying.
 
 **v7.3**
 - Removed Instance Selector
