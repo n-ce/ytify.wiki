@@ -1,4 +1,4 @@
-**v7.7
+**v7.7**
 - Translations
 - Allow Duplicates Button in Queue
 
