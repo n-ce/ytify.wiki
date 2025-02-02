@@ -9,6 +9,11 @@ The workings of the entire project will be documented here for future contributo
 - You can provide your own APIs at https://github.com/n-ce/ytify/blob/main/src/lib/store.ts
 ```typescript
 export const store = {
+  player: {
+    hls: {
+      api: string[]  
+    }
+  },
   api: {
     piped: string[],
     invidious: string[],
@@ -18,7 +23,7 @@ export const store = {
 ```
 
 # API handling
-https://github.com/n-ce/ytify/blob/da64e12d97f38b13b74e9597332347d28ffa7722/src/modules/start.ts#L11-L27
+https://github.com/n-ce/ytify/blob/main/src/modules/start.ts
 
 The Piped API is used in retrieving
 - Search Results `/search?q={}&f={}`
@@ -41,32 +46,32 @@ https://github.com/n-ce/ytify/blob/main/src/scripts/audioEvents.ts
 ### Database Overview
 ```jsonc
 {
-"collection1":{},
-"collection2":{},
-/* ........., */
-"history":{},
-"discover":{},
-"favorites":{},
-"listenLater":{},
-"channels":{},
-"playlists":{},
+  "collection1": {},
+  "collection2": {},
+  /* ........., */
+  "history": {},
+  "discover": {},
+  "favorites": {},
+  "listenLater": {},
+  "channels": {},
+  "playlists": {},
 }
 ```
 - Collections are renamable/deletable, while rest are known as reserved collections which cannot be deleted or renamable.
 ```jsonc
 "MyCollection" : {
-"id1:string":{
-"id1":string, // 11 letter yt stream id
-"title":string,
-"duration":string, // 'HH?:MM:SS' reduces computation
-"channelUrl":string // /channel/:channelId
-},
-"id2:string":{
-"id2":string, // 11 letter yt stream id
-"title":string,
-"duration":string, // 'HH?:MM:SS' reduces computation
-"channelUrl":string // /channel/:channelId
-},
+  "id1": {
+    "id1": string, // 11 letter yt  stream id
+    "title":string,
+    "duration":string, // 'HH?:MM:SS'  reduces computation
+    "channelUrl":string // /channel/:channelId
+  },
+  "id2": {
+    "id2": string, // 11 letter yt stream id
+    "title":string,
+    "duration":string, //  'HH?:MM:SS' reduces computation
+    "channelUrl":string // /channel/:channelId
+  },
 /* ... */
 }
 ```
