@@ -1,3 +1,6 @@
+**v7.8**
+- Library Cloud Sync
+
 **v7.7**
 - Translations by @optim77
 - Allow Duplicates Button in Queue
