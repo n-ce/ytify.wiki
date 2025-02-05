@@ -1,5 +1,6 @@
 **v7.8**
 - Library Cloud Sync
+- Watch Mode
 
 **v7.7**
 - Translations by @optim77
