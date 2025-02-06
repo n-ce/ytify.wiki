@@ -1,27 +1,22 @@
-- You can copy any youtube video link and enter it into the search bar to automatically start playing the audio.
-- You can also install it as an app, after which the app will start showing in the share menu whenever you share something, you can share any youtube link into it and it will play it.
-- While you can continue to use ytify without even touching the <b>Library</b>, but for a more personal experience it is recommended.
-- ytify is built from the very start to use the lowest amount of bandwidth possible, it can play audio on very slow internet speeds.
-- You can even turn off all thumbnails in settings, which saves bandwidth and speeds up the experience.
-- Use the Queue for smoother playback experience. (next audio in queue's playback data is prefetched while your listening to the current audio, minimizing any loading process)
-- The title of the song is a text link which you can press and hold to share current playing music.
-- Whatever you listen to gets saved to History (in Library).
-- Have you seen the list of videos that appear below every youtube video you are watching? These are known as <i>recommended videos</i> and ytify stores them and showcases a subset of them to you in 'Discover'.
-- You can turn off storing history & discoveries in settings for a more clean slate experience.
-- When you click on a 3 dot button of a stream, it opens up a menu of actions you can take on the stream
-- One of those actions is <b>Add To</b>, which lets you add that stream to a list of your choice.
-- We call playlists in ytify as collections. This is done to distinguish between youtube's own playlists.
-- If you subscribe to a youtube playlist it remains a playlist, you cannot modify anything in it other than unsubscribe.
-- If you import a youtube playlist it becomes a ytify collection, you can rename it, remove and add streams to it freely.
-- There are some pre-existing collections that cannot be deleted, these are History, Discover, Favorites and Listen Later.
-- Listen Later is like bookmarks but for streams you want to listen to, just not right now.
-- The entire library is stored in your browser data using Local Storage. A usual library is around 1MB in size. You should always take a backup of this data through the available export button.
-- Library Cloud Sync is a temporary data reserve, that synchronizes your library everytime you open ytify. To get your data back, you must login with an empty library.
-If inactive for a week, the data will be erased from the server automatically.
-- If you face a blank screen bug and you don't want to clear your library data, you may open https://ytify.netlify.app?reset 
-which will reset everything but the library.
-- Ways of Reporting Bugs :
-  - [Github Issues](https://github.com/n-ce/ytify/issues)
-  - Directly through the web app [settings](https://ytify.us.kg/settings), No registration required but One way communication so should only be used when there's no other way.
-  - [Telegram](https://t.me/ytifytg)
-  - [Matrix](https://matrix.to/#/#ytify:matrix.org)
+**Effortless YouTube Audio, Anywhere:**
+
+* **Instant Playback:** Simply paste a YouTube video link into the search bar and enjoy the audio instantly.
+* **Share to Play:** Install ytify as an app, and it seamlessly integrates with your device's share menu. Share any YouTube link, and ytify will start playing the audio.
+* **Personalized Library (Optional):** While you can use ytify directly without a Library, a personalized Library enhances your experience.
+* **Ultra-Efficient Bandwidth Usage:** ytify is designed for minimal data consumption, ensuring smooth playback even on slow internet connections. Optimize further by disabling thumbnails in settings which also reduces energy consumption.
+* **Seamless Playback with Queue:** The Queue prefetches the next audio, minimizing loading times and creating an uninterrupted listening experience.
+* **Easy Sharing:** Long-press the song title to share the currently playing audio.
+* **Automatic History:** Your listening history is automatically saved in the Library.
+* **Discover New Audio:** Explore a selection of recommended videos in the 'Discover' section, curated from the audios you listen to. Control history and discovery storage in settings.
+* **Streamlined Stream Management:** The 3-dot menu on each stream provides options to manage your listening, including the powerful "Add To" feature.
+* **Collections (Playlists):** Organize your audio streams into custom collections (ytify's term for playlists, distinct from YouTube's own playlists).
+* **Playlist Management:** Subscribe to YouTube playlists (read-only) or import them as editable ytify collections.
+* **Pre-built Collections:** ytify includes essential collections: History, Discover, Favorites, and Listen Later (for bookmarking streams).
+* **Local Storage & Backup:** Your Library (approximately 1MB) is stored locally in your browser data. Regularly back up your data using the export function in settings. Your browser data will remain untouched by cloud sync.
+* **Cloud Sync (Temporary & Non-Restorable After 1 Week):** Library Cloud Sync provides a *temporary* backup, syncing your library on each visit.  **Important:** If inactive for a week, the data will be *permanently erased* from the server and *cannot be restored*.  To get your data back, you must log in with an empty library *before* the one-week period expires.
+* **Reset Option:** If you encounter a blank screen, use `https://ytify.netlify.app?reset` to reset ytify without clearing your library.
+* **Bug Reporting:**
+    * [GitHub Issues](https://github.com/n-ce/ytify/issues)
+    * In-app [settings](https://ytify.us.kg/settings)(one-way communication)
+    * [Telegram](https://t.me/ytifytg)
+    * [Matrix](https://matrix.to/#/#ytify:matrix.org)
