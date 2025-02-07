@@ -14,7 +14,7 @@
 * **Pre-built Collections:** ytify includes essential collections: History, Discover, Favorites, and Listen Later (for bookmarking streams).
 * **Local Storage & Backup:** Your Library (approximately 1MB) is stored locally in your browser data. Regularly back up your data using the export function in settings. Your browser data will remain untouched by cloud sync.
 * **Cloud Sync (Temporary & Non-Restorable After 1 Week):** Library Cloud Sync provides a *temporary* backup, syncing your library on each visit.  **Important:** If inactive for a week, the data will be *permanently erased* from the server and *cannot be restored*.  To get your data back, you must log in with an empty library *before* the one-week period expires.
-* **Reset Option:** If you encounter a blank screen, use `https://ytify.netlify.app?reset` to reset ytify without clearing your library.
+* **Reset Option:** If you encounter a blank screen, use `https://ytify.us.kg?reset` to reset ytify without clearing your library.
 * **Bug Reporting:**
     * [GitHub Issues](https://github.com/n-ce/ytify/issues)
     * In-app [settings](https://ytify.us.kg/settings)(one-way communication)
