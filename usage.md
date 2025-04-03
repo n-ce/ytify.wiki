@@ -24,4 +24,4 @@
 
 # using ytify with newpipe
 - go to ytify settings and set 'link hosts' to YouTube.
-- now you can share any of your library items to newpipe for playback
+- now you can share any of your library items to newpipe for playback by 'press and hold' on a stream item, like a traditional url.
