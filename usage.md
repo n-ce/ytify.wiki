@@ -20,3 +20,8 @@
     * In-app [settings](https://ytify.pp.ua/settings)(one-way communication)
     * [Telegram](https://t.me/ytifytg)
     * [Matrix](https://matrix.to/#/#ytify:matrix.org)
+
+
+# using ytify with newpipe
+- go to ytify settings and set 'link hosts' to YouTube.
+- now you can share any of your library items to newpipe for playback
