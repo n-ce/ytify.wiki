@@ -1,3 +1,5 @@
+We have adopted incremental rolling release model, please visit https://github.com/n-ce/ytify/commits as the changelog medium
+
 **v7.8**
 - Library Cloud Sync
 - Watch Mode
