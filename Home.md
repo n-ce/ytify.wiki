@@ -95,6 +95,11 @@ https://github.com/n-ce/ytify/blob/main/src/scripts/audioEvents.ts
 - artists are special items in channels with a name starting with 'Artist - ', this text however is prepended via ytify itself.
 
 
+# Sonetta
+Sonetta is a metadata translation layer which in theory can convert any metadata into a ytify library item using the power of the Piped API.
+The ['Import Songshift'](https://github.com/n-ce/ytify/blob/main/src/modules/importSongshiftStreams.ts) function in library is powered by Sonetta.
+
+
 # Queue
 https://github.com/n-ce/ytify/blob/main/src/scripts/queue.ts
 
