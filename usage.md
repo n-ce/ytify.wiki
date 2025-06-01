@@ -22,6 +22,6 @@
     * [Matrix](https://matrix.to/#/#ytify:matrix.org)
 
 
-# using ytify with newpipe
+# using ytify with other applications
 - go to ytify settings and set 'link hosts' to YouTube.
-- now you can share any of your library items to newpipe for playback by 'press and hold' on a stream item, like a traditional url.
+- now you can share any of your library items to other applications for playback by 'press and hold' on a stream item, like a traditional url.
