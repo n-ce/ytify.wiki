@@ -1,3 +1,10 @@
+**v8** [Roadmap, ETA Aug, Sep 2025]
+- Full app SolidJS Rendering
+- CloudSync v3
+- Open-Props Maintainable CSS
+- Player Immersive Mode
+- Horizon Navigation
+
 **v7x8** [May, June, July 2025]
 - Ported SolidJS components to uhtml
 - CloudSync v2
@@ -63,7 +70,7 @@
 - Collection sharing links now use `?si=` instead of `?shareId=` 
 - Switched image proxy to `wsrv.nl`.
 
-**v7.0**
+**v7.0** [2024]
 - New & Improved User Interface.
 - Faster & Smoother User Experience with new features.
 - Channel & Playlist Subscription Support.
@@ -185,7 +192,7 @@
 **v6.1**
 - Download Functionality
 
-**v6.0**
+**v6.0** [2023]
 - [Full Changelog](https://github.com/n-ce/ytify/discussions/125)
 
 **v5.16**
@@ -287,7 +294,7 @@
 - 128kbps hq button
 - pwa support
 
-**v1**
+**v1** [2022]
 - input field to take url
 - using howler js to handle audio
 - using clipboard api to take url
