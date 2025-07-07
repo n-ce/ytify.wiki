@@ -1,6 +1,20 @@
-We have adopted incremental rolling release model, please visit https://github.com/n-ce/ytify/commits as the changelog medium
+**v7x8** [May, June, July 2025]
+- Ported SolidJS components to uhtml
+- CloudSync v2
+- Removed Player Bitrate Selector
+- Queue Prefetch including Audio
+- JioSaavn Music Streaming support
+- Cleaner Library View
+- Merged Default Collections into User Collections List
+- Queue Support for Watching Videos
+- Render ActionsMenu only when invoked
+- Added Section Headings with Dropdown Menu
+- Replaced Noto Sans with System Font
+- Added Alphabetical Sorting by Title & Author to Collections
+- Added Songshift Import to Library
+- Moved Settings from Navigation to Search dropdown menu
 
-**v7.8**
+**v7.8** [Feb 2025]
 - Library Cloud Sync
 - Watch Mode
 - YTM Filter in Upcoming
