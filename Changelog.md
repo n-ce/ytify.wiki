@@ -1,8 +1,6 @@
-**v8** [Roadmap, ETA Aug, Sep 2025]
+**v8a** [Roadmap, July 2025]
 - Full app SolidJS Rendering
-- CloudSync v3
 - Open-Props Maintainable CSS
-- Player Immersive Mode
 - Horizon Navigation
 
 **v7x8** [May, June, July 2025]
