@@ -64,13 +64,15 @@ https://github.com/n-ce/ytify/blob/main/src/scripts/audioEvents.ts
     "id1": string, // 11 letter yt  stream id
     "title":string,
     "duration":string, // 'HH?:MM:SS'  reduces computation
-    "channelUrl":string // /channel/:channelId
+    "channelUrl":string // /channel/:channelId,
+    "lastUpdated":string // ISO String
   },
   "id2": {
     "id2": string, // 11 letter yt stream id
     "title":string,
     "duration":string, //  'HH?:MM:SS' reduces computation
-    "channelUrl":string // /channel/:channelId
+    "channelUrl":string // /channel/:channelId,
+    "lastUpdated":string // ISO String
   },
 /* ... */
 }
