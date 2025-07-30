@@ -1,4 +1,4 @@
-**v8a** [Roadmap, July 2025]
+**v8.0** [August 2025]
 - Full app SolidJS Rendering
 - Open-Props Maintainable CSS
 - Horizon Navigation
