@@ -19,7 +19,6 @@
     * [GitHub Issues](https://github.com/n-ce/ytify/issues)
     * In-app [settings](https://ytify.pp.ua/settings)(one-way communication)
     * [Telegram](https://t.me/ytifytg)
-    * [Matrix](https://matrix.to/#/#ytify:matrix.org)
 
 
 # using ytify with other applications
