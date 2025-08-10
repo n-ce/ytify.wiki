@@ -119,7 +119,7 @@ https://github.com/n-ce/ytify/blob/main/src/scripts/queue.ts
 - In September 2024 due to ongoing YT bans, the Unified Instance Architechture was deprecated in favor of Dynamic Instance Architechture which prioritizes data fetching over unification but is still built on top of the unified base list, and the list continues to be maintained by Uma.
 - By the end of November 2024, a fallback unofficial instance was added along with an emergency mode powered by cobalt.
 - By the end of december, the system has successfully migrated to fully integrated automated audio testing and does not depend on a single proxy and instead functions dynamically on multiple proxies.
-- By the end of August, uma strategically provides just the right amount of instances and fields greatly increasing the chances of a successful playback.
+- By the end of August 2025, we completely deprecate unified instances and the need for hls. uma strategically provides just the right amount of instances and fields greatly increasing the chances of a successful progressive streaming.
 
 # Icons
 To modify icons in the project, one has to first sync with the full icon base by
